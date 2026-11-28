@@ -1,0 +1,31 @@
+# 🛡️ ScamShield - Reddit Scam Detector
+
+AI-powered tool that protects people around the world from online scams on Reddit.
+
+## How To Play - Game of the Day
+Open the site, press PLAY NOW, guess SCAM or SAFE. Get +100 points for correct answer.
+
+## How We Meet The Hackathon Criteria
+
+### 1. Intuitive Onboarding
+Get players to meaningful play quickly by minimizing setup screens and guided first-time user experiences. Rely on contextual hints rather than overwhelming wall-of-text instructions.
+In our game: No sign-up. 1 button PLAY NOW. Game starts in 3 seconds.
+
+### 2. Visual Craft
+Establish a clear visual identity with accessible contrast, legible text, un-cluttered controls, and responsive feedback. Avoid distracting visuals or unstyled generic components.
+In our game: Clean white layout, big RED = SCAM and GREEN = SAFE buttons, clear feedback after every guess.
+
+### 3. Calibrated Daily Content
+Deliver fresh, bite-sized daily value with sufficient variety and replayability to make players want to return each day. Ensure gameplay is legible, fair, and fun.
+In our game: Daily Challenge with different messages every round. Score + Streak system to come back tomorrow.
+
+### 4. Focused Gameplay
+One core loop only: Spot The Scam. Guess, get score, play again.
+
+## Files
+- `index.html` - The main page
+- `app.js` - The logic to detect scams
+- `style.css` - The design
+
+## License
+MIT License
